@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.ejercicio1 {
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+}
+
+.ejercicio1 .caja {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.ejercicio2 .contenedor {
+    display: flex;
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 50px;
+}
+
+.ejercicio2 .lateral {
+    background-color: #80deea;
+    flex: 1;
+    padding: 10px;
+}
+
+.ejercicio2 .principal {
+    background-color: #b2dfdb;
+    flex: 3;
+    padding: 10px;
+}
+
+.ejercicio3 .contenedor {
+    display: flex;
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.ejercicio3 .lateral {
+    background-color: #80deea;
+    flex: 1;
+    padding: 20px;
+}
+
+.ejercicio3 .lateral ul {
+    list-style: none;
+}
+
+.ejercicio3 .lateral li {
+    margin: 15px 0;
+    border-bottom: 1px solid #444;
+}
+
+.ejercicio3 .lateral a {
+    text-decoration: none;
+    color: black;
+    display: block;
+    padding: 5px 0;
+}
+
+.ejercicio3 .principal {
+    background-color: #b2dfdb;
+    flex: 3;
+    padding: 20px;
+}
+/* --- EJERCICIO 4: TARJETA DE PRESENTACIÓN --- */
+.ejercicio4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 350px;
+    margin-bottom: 50px;
+    background-color: #f0f0f0;
+}
+
+.tarjeta {
+    width: 320px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: white;
+}
+
+.tarjeta-header {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+.tarjeta-body {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start; /* alinea arriba */
+    align-items: flex-start; /* evita que se centre */
+    padding: 40px 20px 150px 20px; 
+    background-color: #fafafa;
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+.tarjeta-footer {
+    background-color: #ccc;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+
+/* --- EJERCICIO 5: COLUMNAS DERECHA E IZQUIERDA --- */
+.ejercicio5 {
+    background-color: #888;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.ejercicio5 .contenedor {
+    display: flex;
+    width: 70%;
+    height: 90%;
+    background-color: white;
+}
+
+.ejercicio5 .columna-izquierda {
+    background-color: #00796b;
+    color: white;
+    flex: 2;
+    padding: 10px;
+}
+
+.ejercicio5 .columna-derecha {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.ejercicio5 .parte-alta,
+.ejercicio5 .parte-baja {
+    flex: 1;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
